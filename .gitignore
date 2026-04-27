@@ -1,0 +1,41 @@
+# ── Environment & secrets ──────────────────────────────────────────
+.env
+.env.local
+.env.production
+*.env
+
+# ── Database ────────────────────────────────────────────────────────
+listings.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+pip-log.txt
+*.egg-info/
+dist/
+build/
+
+# ── OS junk ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Uploads / temp ──────────────────────────────────────────────────
+uploads/
+temp/
+*.log
+
+# ── IDE ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
